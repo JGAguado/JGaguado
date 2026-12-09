@@ -2,20 +2,20 @@
 
 I'm Jon, a passionate engineer and maker enthusiast based in **Vienna, Austria** 🇦🇹, where we have today:
 
-### ☁️ Broken clouds 
+### 🌦️ Light rain 
 
 🌡️ Temperature: 
-* Current: 2°C
-* Feels like: -4°C
-* Min: 1°C 
-* Max: 3°C  
+* Current: 4°C
+* Feels like: 0°C
+* Min: 3°C 
+* Max: 5°C  
 
-💧 Humidity: 86%  
+💧 Humidity: 82%  
 🌬️ Wind: 
-* Speed: 31 km/h 
-* Direction: NW  
+* Speed: 19 km/h 
+* Direction: W  
 
-🕒 Updated: 2026-12-09 03:10 UTC
+🕒 Updated: 2026-12-09 19:55 UTC
 
 ---
 
@@ -27,4 +27,4 @@ I'm Jon, a passionate engineer and maker enthusiast based in **Vienna, Austria**
 | Fri | 🌦️ Rain | 1°C / 5°C |
 | Sat | ❄️ Snow | 0°C / 2°C |
 | Sun | ❄️ Snow | 1°C / 3°C |
-| Mon | 🌦️ Rain | 1°C / 4°C |
+| Mon | 🌦️ Rain | 1°C / 5°C |
