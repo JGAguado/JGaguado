@@ -5,17 +5,17 @@ I'm Jon, a passionate engineer and maker enthusiast based in **Vienna, Austria**
 ### 🌙 Clear sky 
 
 🌡️ Temperature: 
-* Current: 11°C
-* Feels like: 10°C
-* Min: 10°C 
-* Max: 12°C  
+* Current: 7°C
+* Feels like: 4°C
+* Min: 6°C 
+* Max: 8°C  
 
-💧 Humidity: 78%  
+💧 Humidity: 89%  
 🌬️ Wind: 
-* Speed: 33 km/h 
+* Speed: 17 km/h 
 * Direction: SE  
 
-🕒 Updated: 2026-12-19 16:29 UTC
+🕒 Updated: 2026-12-19 20:51 UTC
 
 ---
 
