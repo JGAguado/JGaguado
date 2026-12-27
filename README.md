@@ -2,20 +2,20 @@
 
 I'm Jon, a passionate engineer and maker enthusiast based in **Vienna, Austria** 🇦🇹, where we have today:
 
-### ☁️ Overcast clouds 
+### ☁️ Broken clouds 
 
 🌡️ Temperature: 
-* Current: 5°C
-* Feels like: 5°C
-* Min: 4°C 
-* Max: 6°C  
+* Current: 8°C
+* Feels like: 4°C
+* Min: 6°C 
+* Max: 9°C  
 
-💧 Humidity: 94%  
+💧 Humidity: 87%  
 🌬️ Wind: 
-* Speed: 2 km/h 
-* Direction: NE  
+* Speed: 23 km/h 
+* Direction: N  
 
-🕒 Updated: 2026-12-27 04:13 UTC
+🕒 Updated: 2026-12-27 12:38 UTC
 
 ---
 
@@ -23,8 +23,8 @@ I'm Jon, a passionate engineer and maker enthusiast based in **Vienna, Austria**
 
 | Day | Weather | Min / Max |
 |-----|---------|------------|
-| Mon | ☁️ Clouds | 6°C / 11°C |
-| Tue | ☁️ Clouds | 5°C / 8°C |
-| Wed | ☁️ Clouds | 2°C / 7°C |
-| Thu | ☁️ Clouds | 1°C / 7°C |
-| Fri | 🌦️ Rain | 4°C / 4°C |
+| Mon | ☁️ Clouds | 7°C / 10°C |
+| Tue | ☁️ Clouds | 5°C / 12°C |
+| Wed | ☁️ Clouds | 3°C / 8°C |
+| Thu | ☁️ Clouds | 2°C / 6°C |
+| Fri | ☁️ Clouds | 3°C / 6°C |
